@@ -1,0 +1,13 @@
+[package]
+name = "your-username/livedrive"
+version = "0.1.0"
+description = "LIVE DRIVE - Full Anonymous Real-time Watch Together Web App"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/your-username/livedrive"
+
+[dependencies]
+"sharrattj/static-web-server" = "1"
+
+[fs]
+public = "dist"
